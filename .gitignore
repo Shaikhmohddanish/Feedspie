@@ -1,0 +1,6 @@
+# Reference downloads of other companies' sites: never commit or deploy
+docs/
+.DS_Store
+node_modules/
+.wrangler/
+public/.hallmark/
